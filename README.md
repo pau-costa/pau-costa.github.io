@@ -28,7 +28,8 @@ pau-costa.github.io/
 ├── js/
 │   └── main.js       → Menú mòbil, animacions i formulari
 ├── imatges/          → Imatges i icones del lloc
-├── informe/          → Informe tècnic del projecte (PDF)
+├── informe/
+│   └── M0373_RA2_P2_Costa.pdf → Informe tècnic del projecte
 └── README.md
 ```
 
