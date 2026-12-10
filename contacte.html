@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pau Costa Vendrell - Contacte</title>
+  <meta name="description" content="Formulari de contacte per posar-te en contacte amb Pau Costa Vendrell.">
+  <link rel="icon" href="imatges/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav aria-label="Navegació principal">
+  <a href="index.html" class="nav-logo" aria-label="Inici">
+    <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Inici</a>
+    <a href="sobre-mi.html">Sobre mi</a>
+    <a href="projectes.html">Projectes</a>
+    <a href="galeria.html">Galeria</a>
+  </div>
+  <a href="contacte.html" class="nav-cta active">Contactar →</a>
+  <button class="ham-btn" id="hamBtn" aria-label="Obrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Inici</a>
+  <a href="sobre-mi.html">Sobre mi</a>
+  <a href="projectes.html">Projectes</a>
+  <a href="galeria.html">Galeria</a>
+  <a href="contacte.html">Contacte</a>
+</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="section-label">01 — Contacte</div>
+      <h2 class="section-title">Parlem? <em>Escriu-me.</em></h2>
+
+      <div class="contact-cards">
+        <a href="mailto:paucostavendrell@gmail.com" class="contact-card reveal">
+          <img src="imatges/gmail.png" alt="Icona de Gmail">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">paucostavendrell@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/paucostavendrell/" target="_blank" rel="noopener" class="contact-card reveal">
+          <img src="imatges/linkedin.png" alt="Icona de LinkedIn">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/paucostavendrell</span>
+        </a>
+      </div>
+
+      <div class="form-card reveal">
+        <h3 style="font-family:var(--display);font-size:1.1rem;margin-bottom:24px;">Enviar missatge directe</h3>
+        <form id="contactForm" action="#" method="POST" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="nom" class="form-label">Nom i cognoms <span class="required">*</span></label>
+              <input type="text" id="nom" name="nom" class="form-input" placeholder="El teu nom" required minlength="2" maxlength="80" autocomplete="name">
+              <p class="form-hint">Mínim 2 caràcters.</p>
+            </div>
+            <div>
+              <label for="email" class="form-label">Correu electrònic <span class="required">*</span></label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required autocomplete="email">
+              <p class="form-hint">Format: usuari@domini.com.</p>
+            </div>
+            <div class="form-full">
+              <label for="assumpte" class="form-label">Assumpte <span class="required">*</span></label>
+              <input type="text" id="assumpte" name="assumpte" class="form-input" placeholder="De què es tracta?" required minlength="3" maxlength="120">
+            </div>
+            <div class="form-full">
+              <label for="missatge" class="form-label">Missatge <span class="required">*</span></label>
+              <textarea id="missatge" name="missatge" class="form-textarea" placeholder="Explica'm..." required minlength="10" maxlength="1000"></textarea>
+              <p class="form-hint">Mínim 10 caràcters.</p>
+            </div>
+            <div class="form-bottom">
+              <span class="form-note">Els camps amb <span class="required">*</span> són obligatoris.</span>
+              <button type="submit" class="btn-solid">Enviar →</button>
+            </div>
+          </div>
+          <p class="form-note" style="margin-top:18px;">
+            ⚠️ Aquest formulari és demostratiu. La validació HTML5 funciona al navegador, però l'enviament real no està configurat.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <a href="index.html" class="footer-logo">
+      <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
+    </a>
+    <p class="footer-center">Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+    <span class="footer-right">HUNGRY FOR SUCCESS</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,11 +1,104 @@
 <!DOCTYPE html>
-<html lang="cat">
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pau Costa - Portafoli </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pau Costa Vendrell - Inici</title>
+  <meta name="description" content="Portfoli personal de Pau Costa Vendrell, tècnic informàtic especialitzat en xarxes, sistemes i desenvolupament web.">
+  <link rel="icon" href="imatges/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-    <h1>WEB</h1>
+<body class="home-page">
+
+<!-- ===== NAVEGACIÓ ===== -->
+<nav aria-label="Navegació principal">
+  <a href="index.html" class="nav-logo" aria-label="Inici">
+    <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Inici</a>
+    <a href="sobre-mi.html">Sobre mi</a>
+    <a href="projectes.html">Projectes</a>
+    <a href="galeria.html">Galeria</a>
+  </div>
+  <a href="contacte.html" class="nav-cta">Contactar →</a>
+  <button class="ham-btn" id="hamBtn" aria-label="Obrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Menú mòbil -->
+<div class="mobile-nav" id="mobileNav" aria-label="Menú mòbil">
+  <a href="index.html">Inici</a>
+  <a href="sobre-mi.html">Sobre mi</a>
+  <a href="projectes.html">Projectes</a>
+  <a href="galeria.html">Galeria</a>
+  <a href="contacte.html">Contacte</a>
+</div>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-mesh"></div>
+    <div class="hero-badge"><span class="badge-dot"></span> Disponible per treballar</div>
+    <h1><span>Pau Costa</span><span>Vendrell</span></h1>
+    <p class="hero-sub">
+      💻 Tècnic Informàtic<br>
+      🔧 Apassionat de les xarxes, els sistemes i tot allò que tingui tecnologia<br>
+      🚀 Construint el futur… una línia de config alhora.
+    </p>
+    <div class="hero-actions">
+      <a href="contacte.html" class="btn-solid">Treballem junts →</a>
+      <a href="projectes.html" class="btn-outline">Veure projectes</a>
+    </div>
+  </section>
+
+<!-- ===== RESUM AMB FOTO INTEGRADA ===== -->
+  <section>
+    <div class="wrap">
+      <div class="section-label">01 — Resum</div>
+      <h2 class="section-title">Passió per la tecnologia, <em>orientat a resultats.</em></h2>
+      
+      <div class="card card-resum-foto reveal">
+        <!-- Part del text -->
+        <div class="resum-text">
+          <p>
+            Sóc en Pau Costa Vendrell, Tècnic en Sistemes Microinformàtics i Xarxes (SMX).
+            Actualment estic cursant el CFGS d'Administració de Sistemes Informàtics en Xarxa amb perfil de Ciberseguretat (ASIX)
+            i compagino els estudis amb projectes reals de desenvolupament web.
+            M'apassiona resoldre problemes tècnics, configurar xarxes i crear interfícies web accessibles i adaptables.
+          </p>
+          <div class="resum-actions">
+            <a href="sobre-mi.html" class="btn-outline">Coneix-me més →</a>
+          </div>
+        </div>
+
+        <!-- Marc de la foto enganxat -->
+        <div class="resum-foto">
+          <img src="imatges/retrat-paucostavendrell.jpeg" alt="Retrat de Pau Costa Vendrell">
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <a href="index.html" class="footer-logo">
+      <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
+    </a>
+    <p class="footer-center">
+      Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic
+    </p>
+    <span class="footer-right">HUNGRY FOR SUCCESS</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
