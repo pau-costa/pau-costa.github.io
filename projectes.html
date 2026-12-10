@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pau Costa Vendrell - Projectes</title>
   <meta name="description" content="Projectes web i tècnics realitzats per Pau Costa Vendrell.">
-  <link rel="icon" href="imatges/favicon.png">
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,93 +13,153 @@
 </head>
 <body>
 
-<nav aria-label="Navegació principal">
+<a href="#contingut" class="skip-link">Salta al contingut principal</a>
+
+<!-- ===== CAPÇALERA I NAVEGACIÓ ===== -->
+<header>
+<nav class="main-nav" aria-label="Navegació principal">
   <a href="index.html" class="nav-logo" aria-label="Inici">
     <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
   </a>
   <div class="nav-links">
     <a href="index.html">Inici</a>
     <a href="sobre-mi.html">Sobre mi</a>
-    <a href="projectes.html" class="active">Projectes</a>
+    <a href="projectes.html" class="active" aria-current="page">Projectes</a>
     <a href="galeria.html">Galeria</a>
   </div>
   <a href="contacte.html" class="nav-cta">Contactar →</a>
-  <button class="ham-btn" id="hamBtn" aria-label="Obrir menú" aria-expanded="false">
+  <button class="ham-btn" id="hamBtn" type="button" aria-label="Obrir menú" aria-expanded="false" aria-controls="mobileNav">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<div class="mobile-nav" id="mobileNav">
+<!-- Menú mòbil (es mostra amb el botó hamburguesa) -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Menú mòbil">
   <a href="index.html">Inici</a>
   <a href="sobre-mi.html">Sobre mi</a>
   <a href="projectes.html">Projectes</a>
   <a href="galeria.html">Galeria</a>
   <a href="contacte.html">Contacte</a>
-</div>
+</nav>
+</header>
 
-<main>
+<main id="contingut">
+  <!-- ===== PROJECTES DESTACATS ===== -->
   <section>
     <div class="wrap">
       <div class="section-label">01 — Projectes</div>
-      <h2 class="section-title">El que he construït. <em>Projectes reals.</em></h2>
+      <h1 class="section-title">El que he construït. <em>Projectes reals.</em></h1>
       <div class="projects-grid">
 
-        <div class="project-card featured reveal">
+        <article class="project-card featured reveal">
           <a href="https://donesamuraisjapo.netlify.app/" target="_blank" rel="noopener" class="project-visual project-visual--japan">
             <img src="imatges/projecte1.png" alt="Captura del projecte Web per a Treball de Recerca">
           </a>
           <div class="project-body">
             <div class="project-eyebrow">Projecte destacat · 01</div>
-            <h3 class="project-title">Web per a Treball de Recerca</h3>
+            <h2 class="project-title">Web per a Treball de Recerca</h2>
             <p class="project-desc">Disseny i desenvolupament d'una pàgina web d'estètica japonesa per a un treball de recerca escolar. Maquetació, tipografia i paleta de colors 100% propis.</p>
             <div class="project-footer">
               <div class="project-stack"><span>HTML</span><span>CSS</span><span>JS</span></div>
               <a href="https://donesamuraisjapo.netlify.app/" target="_blank" rel="noopener" class="project-link">Veure ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="project-card featured reveal">
+        <article class="project-card featured reveal">
           <a href="https://fundacioespiga.netlify.app/" target="_blank" rel="noopener" class="project-visual project-visual--espiga">
             <img src="imatges/projecte2.png" alt="Captura del projecte Web per a la Fundació L'Espiga">
           </a>
           <div class="project-body">
             <div class="project-eyebrow">Projecte destacat · 02</div>
-            <h3 class="project-title">Web per a una Fundació</h3>
+            <h2 class="project-title">Web per a una Fundació</h2>
             <p class="project-desc">Disseny i configuració d'una pàgina web institucional per a la Fundació L'Espiga durant les pràctiques FCT. Accessibilitat i navegació adaptada a usuaris amb necessitats especials.</p>
             <div class="project-footer">
               <div class="project-stack"><span>Wordpress</span></div>
               <a href="https://fundacioespiga.netlify.app/" target="_blank" rel="noopener" class="project-link">Veure ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="project-card featured reveal">
+        <article class="project-card featured reveal">
           <a href="https://copedesolutions.netlify.app" target="_blank" rel="noopener" class="project-visual project-visual--copede">
             <img src="imatges/projecte3.png" alt="Captura del projecte Web Intermodular SMX">
           </a>
           <div class="project-body">
             <div class="project-eyebrow">Projecte destacat · 03</div>
-            <h3 class="project-title">Web Projecte Intermodular SMX</h3>
+            <h2 class="project-title">Web Projecte Intermodular SMX</h2>
             <p class="project-desc">Disseny i desenvolupament de la web corporativa per a l'empresa grupal del projecte intermodular de SMX. Inclou presentació de serveis, equip i contacte.</p>
             <div class="project-footer">
               <div class="project-stack"><span>HTML</span><span>CSS</span><span>JS</span></div>
               <a href="https://copedesolutions.netlify.app" target="_blank" rel="noopener" class="project-link">Veure ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
+      </div>
+    </div>
+  </section>
+  <!-- ===== TAULA RESUM DE PROJECTES ===== -->
+  <section>
+    <div class="wrap">
+      <div class="section-label">02 — Resum</div>
+      <h2 class="section-title">Comparativa de projectes. <em>D'un cop d'ull.</em></h2>
+      <!-- El contenidor .table-wrap permet desplaçament horitzontal en pantalles petites -->
+      <div class="table-wrap reveal">
+        <table>
+          <caption>Resum dels projectes web realitzats: context, tecnologies i allotjament</caption>
+          <thead>
+            <tr>
+              <th scope="col">Projecte</th>
+              <th scope="col">Context</th>
+              <th scope="col">Tecnologies</th>
+              <th scope="col">Allotjament</th>
+              <th scope="col">Enllaç</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Web per a Treball de Recerca</th>
+              <td>Treball de recerca escolar</td>
+              <td>HTML, CSS, JS</td>
+              <td>Netlify</td>
+              <td><a href="https://donesamuraisjapo.netlify.app/" target="_blank" rel="noopener" class="table-link">Visitar ↗</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Web per a una Fundació</th>
+              <td>Pràctiques FCT a la Fundació L'Espiga</td>
+              <td>WordPress</td>
+              <td>Netlify</td>
+              <td><a href="https://fundacioespiga.netlify.app/" target="_blank" rel="noopener" class="table-link">Visitar ↗</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Web Projecte Intermodular SMX</th>
+              <td>Projecte grupal del cicle SMX</td>
+              <td>HTML, CSS, JS</td>
+              <td>Netlify</td>
+              <td><a href="https://copedesolutions.netlify.app" target="_blank" rel="noopener" class="table-link">Visitar ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 </main>
 
+<!-- ===== PEU DE PÀGINA ===== -->
 <footer>
   <div class="footer-inner">
-    <a href="index.html" class="footer-logo">
+    <a href="index.html" class="footer-logo" aria-label="Tornar a l'inici">
       <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
     </a>
-    <p class="footer-center">Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+    <div class="footer-center">
+      <p>Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+      <address class="footer-contact">
+        <a href="mailto:paucostavendrell@gmail.com">paucostavendrell@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/paucostavendrell/" target="_blank" rel="noopener">LinkedIn ↗</a> ·
+        Vilafranca del Penedès
+      </address>
+    </div>
     <span class="footer-right">HUNGRY FOR SUCCESS</span>
   </div>
 </footer>

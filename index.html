@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pau Costa Vendrell - Inici</title>
   <meta name="description" content="Portfoli personal de Pau Costa Vendrell, tècnic informàtic especialitzat en xarxes, sistemes i desenvolupament web.">
-  <link rel="icon" href="imatges/favicon.png">
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,33 +13,37 @@
 </head>
 <body class="home-page">
 
-<!-- ===== NAVEGACIÓ ===== -->
-<nav aria-label="Navegació principal">
+<a href="#contingut" class="skip-link">Salta al contingut principal</a>
+
+<!-- ===== CAPÇALERA I NAVEGACIÓ ===== -->
+<header>
+<nav class="main-nav" aria-label="Navegació principal">
   <a href="index.html" class="nav-logo" aria-label="Inici">
     <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
   </a>
   <div class="nav-links">
-    <a href="index.html" class="active">Inici</a>
+    <a href="index.html" class="active" aria-current="page">Inici</a>
     <a href="sobre-mi.html">Sobre mi</a>
     <a href="projectes.html">Projectes</a>
     <a href="galeria.html">Galeria</a>
   </div>
   <a href="contacte.html" class="nav-cta">Contactar →</a>
-  <button class="ham-btn" id="hamBtn" aria-label="Obrir menú" aria-expanded="false">
+  <button class="ham-btn" id="hamBtn" type="button" aria-label="Obrir menú" aria-expanded="false" aria-controls="mobileNav">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<!-- Menú mòbil -->
-<div class="mobile-nav" id="mobileNav" aria-label="Menú mòbil">
+<!-- Menú mòbil (es mostra amb el botó hamburguesa) -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Menú mòbil">
   <a href="index.html">Inici</a>
   <a href="sobre-mi.html">Sobre mi</a>
   <a href="projectes.html">Projectes</a>
   <a href="galeria.html">Galeria</a>
   <a href="contacte.html">Contacte</a>
-</div>
+</nav>
+</header>
 
-<main>
+<main id="contingut">
   <!-- ===== HERO ===== -->
   <section class="hero">
     <div class="hero-mesh"></div>
@@ -86,15 +90,20 @@
   </section>
 </main>
 
-<!-- ===== FOOTER ===== -->
+<!-- ===== PEU DE PÀGINA ===== -->
 <footer>
   <div class="footer-inner">
-    <a href="index.html" class="footer-logo">
+    <a href="index.html" class="footer-logo" aria-label="Tornar a l'inici">
       <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
     </a>
-    <p class="footer-center">
-      Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic
-    </p>
+    <div class="footer-center">
+      <p>Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+      <address class="footer-contact">
+        <a href="mailto:paucostavendrell@gmail.com">paucostavendrell@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/paucostavendrell/" target="_blank" rel="noopener">LinkedIn ↗</a> ·
+        Vilafranca del Penedès
+      </address>
+    </div>
     <span class="footer-right">HUNGRY FOR SUCCESS</span>
   </div>
 </footer>

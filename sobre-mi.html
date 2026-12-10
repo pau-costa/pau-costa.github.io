@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pau Costa Vendrell - Sobre Mi</title>
   <meta name="description" content="Coneix la meva trajectòria, habilitats tècniques, estudis i certificacions.">
-  <link rel="icon" href="imatges/favicon.png">
+  <link rel="icon" href="imatges/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,31 +13,40 @@
 </head>
 <body>
 
-<nav aria-label="Navegació principal">
+<a href="#contingut" class="skip-link">Salta al contingut principal</a>
+
+<!-- ===== CAPÇALERA I NAVEGACIÓ ===== -->
+<header>
+<nav class="main-nav" aria-label="Navegació principal">
   <a href="index.html" class="nav-logo" aria-label="Inici">
     <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
   </a>
   <div class="nav-links">
     <a href="index.html">Inici</a>
-    <a href="sobre-mi.html" class="active">Sobre mi</a>
+    <a href="sobre-mi.html" class="active" aria-current="page">Sobre mi</a>
     <a href="projectes.html">Projectes</a>
     <a href="galeria.html">Galeria</a>
   </div>
   <a href="contacte.html" class="nav-cta">Contactar →</a>
-  <button class="ham-btn" id="hamBtn" aria-label="Obrir menú" aria-expanded="false">
+  <button class="ham-btn" id="hamBtn" type="button" aria-label="Obrir menú" aria-expanded="false" aria-controls="mobileNav">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<div class="mobile-nav" id="mobileNav">
+<!-- Menú mòbil (es mostra amb el botó hamburguesa) -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Menú mòbil">
   <a href="index.html">Inici</a>
   <a href="sobre-mi.html">Sobre mi</a>
   <a href="projectes.html">Projectes</a>
   <a href="galeria.html">Galeria</a>
   <a href="contacte.html">Contacte</a>
-</div>
+</nav>
+</header>
 
-<main>
+<main id="contingut">
+  <!-- Títol principal de la pàgina (ocult visualment, útil per a lectors de pantalla i SEO) -->
+  <h1 class="visually-hidden">Sobre mi — Pau Costa Vendrell</h1>
+
   <!-- ===== HABILITATS ===== -->
   <section>
     <div class="wrap">
@@ -48,46 +57,46 @@
           <h3>Xarxes & Sistemes</h3>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Cisco Packet Tracer / Xarxes LAN</span><span class="skill-pct">80%</span></div>
-            <div class="skill-track"><div class="skill-bar" style="width:80%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar pct-80"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Windows Server / Active Directory</span><span class="skill-pct">70%</span></div>
-            <div class="skill-track"><div class="skill-bar" style="width:70%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar pct-70"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Linux (Debian / Ubuntu)</span><span class="skill-pct">75%</span></div>
-            <div class="skill-track"><div class="skill-bar green" style="width:75%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar green pct-75"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Virtualització (VirtualBox / VMware)</span><span class="skill-pct">65%</span></div>
-            <div class="skill-track"><div class="skill-bar" style="width:65%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar pct-65"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Manteniment de Maquinari</span><span class="skill-pct">85%</span></div>
-            <div class="skill-track"><div class="skill-bar green" style="width:85%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar green pct-85"></div></div>
           </div>
         </div>
         <div class="skill-group reveal">
           <h3>Desenvolupament Web</h3>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">HTML5</span><span class="skill-pct">85%</span></div>
-            <div class="skill-track"><div class="skill-bar purple" style="width:85%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar purple pct-85"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">CSS3 / Disseny Responsive</span><span class="skill-pct">80%</span></div>
-            <div class="skill-track"><div class="skill-bar purple" style="width:80%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar purple pct-80"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">JavaScript (bàsic)</span><span class="skill-pct">55%</span></div>
-            <div class="skill-track"><div class="skill-bar purple" style="width:55%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar purple pct-55"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">WordPress</span><span class="skill-pct">65%</span></div>
-            <div class="skill-track"><div class="skill-bar purple" style="width:65%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar purple pct-65"></div></div>
           </div>
           <div class="skill-row">
             <div class="skill-meta"><span class="skill-name">Git / Control de versions</span><span class="skill-pct">50%</span></div>
-            <div class="skill-track"><div class="skill-bar" style="width:50%"></div></div>
+            <div class="skill-track" aria-hidden="true"><div class="skill-bar pct-50"></div></div>
           </div>
         </div>
       </div>
@@ -99,29 +108,29 @@
     <div class="wrap">
       <div class="section-label">02 — Experiència Laboral</div>
       <h2 class="section-title">Trajectòria. <em>Aprenent pel camí.</em></h2>
-      <div class="card reveal">
+      <article class="card reveal">
         <div class="project-eyebrow">Juny 2025 – Juny 2026 · Finalitzat</div>
         <h3 class="project-title">Pràctiques CFGM — Desenvolupador Web</h3>
         <p class="cert-issuer">Fundació L'Espiga</p>
-        <p class="project-desc" style="margin-top:10px;">
+        <p class="project-desc mt-sm">
           Pràctiques formatives en empresa real corresponents al mòdul FCT del cicle SMX.
           Aplicació directa de coneixements en WordPress en un entorn
           professional amb usuaris reals.
         </p>
-        <div class="project-stack" style="margin-top:16px;">
+        <div class="project-stack mt-md">
           <span>WordPress</span>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
   <!-- ===== ESTUDIS ===== -->
   <section>
     <div class="wrap">
-      <div class="section-label">03 — Formació Academica</div>
+      <div class="section-label">03 — Formació Acadèmica</div>
       <h2 class="section-title">Estudis i certificacions. <em>Preparant-me per al futur.</em></h2>
 
-      <h3 style="font-family:var(--display);font-size:1.4rem;margin-bottom:24px;">🎓 Estudis</h3>
+      <h3 class="subsection-title">🎓 Estudis</h3>
       <div class="timeline">
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
@@ -155,40 +164,48 @@
         </div>
       </div>
 
-      <h3 style="font-family:var(--display);font-size:1.4rem;margin:48px 0 24px;">📜 Certificacions</h3>
+      <h3 class="subsection-title subsection-title--spaced">📜 Certificacions</h3>
       <div class="certs-grid">
-        <div class="cert-card reveal">
+        <article class="cert-card reveal">
           <h4 class="cert-title">Introducció a les Xarxes</h4>
           <p class="cert-issuer">Cisco Networking Academy</p>
           <p class="cert-date">2025</p>
           <p class="cert-desc">Fonaments de xarxes amb Cisco: topologies, configuració de dispositius, protocols IPv4/IPv6.</p>
           <a href="https://www.credly.com/badges/04110524-fdcd-40bd-911e-27193510c397" target="_blank" rel="noopener" class="cert-link">Certificat ↗</a>
-        </div>
-        <div class="cert-card reveal">
+        </article>
+        <article class="cert-card reveal">
           <h4 class="cert-title">Linux Des de Zero</h4>
           <p class="cert-issuer">OpenWebinars</p>
           <p class="cert-date">2026</p>
           <p class="cert-desc">Administració de sistemes Linux: shell avançat, gestió d'usuaris i permisos, processos i serveis.</p>
           <a href="https://openwebinars.net/cert/Xdb5" target="_blank" rel="noopener" class="cert-link">Certificat ↗</a>
-        </div>
-        <div class="cert-card reveal">
+        </article>
+        <article class="cert-card reveal">
           <h4 class="cert-title">Fonaments de ChatGPT</h4>
           <p class="cert-issuer">Banco Santander Academy</p>
           <p class="cert-date">2026</p>
           <p class="cert-desc">Principis d'IA, prompting efectiu, casos d'ús pràctics i aplicacions de ChatGPT en entorns professionals.</p>
           <a href="https://drive.google.com/file/d/1jwANUutJjLisXYd4hV_L4l1tgCBP-04H/view" target="_blank" rel="noopener" class="cert-link">Certificat ↗</a>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 </main>
 
+<!-- ===== PEU DE PÀGINA ===== -->
 <footer>
   <div class="footer-inner">
-    <a href="index.html" class="footer-logo">
+    <a href="index.html" class="footer-logo" aria-label="Tornar a l'inici">
       <img src="imatges/logo-web.png" alt="Logotip de Pau Costa">
     </a>
-    <p class="footer-center">Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+    <div class="footer-center">
+      <p>Dissenyat per <a href="index.html">Pau Costa Vendrell</a> · 2026 · Tècnic Informàtic</p>
+      <address class="footer-contact">
+        <a href="mailto:paucostavendrell@gmail.com">paucostavendrell@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/paucostavendrell/" target="_blank" rel="noopener">LinkedIn ↗</a> ·
+        Vilafranca del Penedès
+      </address>
+    </div>
     <span class="footer-right">HUNGRY FOR SUCCESS</span>
   </div>
 </footer>
