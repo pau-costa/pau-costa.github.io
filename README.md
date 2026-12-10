@@ -14,15 +14,6 @@ projectes, una galeria d'imatges i un formulari de contacte.
 
 🔗 **https://pau-costa.github.io**
 
-## Instruccions d'accés
-
-- **En línia:** obre l'enllaç anterior amb qualsevol navegador (ordinador, tauleta o mòbil).
-- **En local:** descarrega o clona el repositori i obre `index.html` al navegador:
-
-  ```bash
-  git clone https://github.com/pau-costa/pau-costa.github.io.git
-  ```
-
 ## Estructura del projecte
 
 ```
